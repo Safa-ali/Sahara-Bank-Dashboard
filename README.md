@@ -20,3 +20,6 @@ Independently conceptualised the application, planned its features and designed 
 
 ## Project Type
 UI/UX Design Prototype – Not a fully functional banking application.
+
+## LINK:
+https://stitch.google.com/projects/2283647458355610448
